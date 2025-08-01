@@ -171,7 +171,7 @@ Por cada pregunta, se recuperan los fragmentos más relevantes y se genera una r
 
 ---
 
-## 💼 Autor y Licencia
+## 💼 Autor
 
 Creado por **[Alejandro Barrera Carvajal](https://github.com/alejandrobarreracarvajal)**
 
