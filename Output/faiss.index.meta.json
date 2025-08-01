@@ -1,0 +1,1672 @@
+[
+  {
+    "chunk_id": "Español_p1_c0",
+    "doc_id": "Español",
+    "page": 1
+  },
+  {
+    "chunk_id": "Español_p2_c0",
+    "doc_id": "Español",
+    "page": 2
+  },
+  {
+    "chunk_id": "Español_p3_c0",
+    "doc_id": "Español",
+    "page": 3
+  },
+  {
+    "chunk_id": "Español_p3_c1",
+    "doc_id": "Español",
+    "page": 3
+  },
+  {
+    "chunk_id": "Italiano_p1_c0",
+    "doc_id": "Italiano",
+    "page": 1
+  },
+  {
+    "chunk_id": "Italiano_p2_c0",
+    "doc_id": "Italiano",
+    "page": 2
+  },
+  {
+    "chunk_id": "Italiano_p3_c0",
+    "doc_id": "Italiano",
+    "page": 3
+  },
+  {
+    "chunk_id": "Italiano_p4_c0",
+    "doc_id": "Italiano",
+    "page": 4
+  },
+  {
+    "chunk_id": "Italiano_p5_c0",
+    "doc_id": "Italiano",
+    "page": 5
+  },
+  {
+    "chunk_id": "Italiano_p6_c0",
+    "doc_id": "Italiano",
+    "page": 6
+  },
+  {
+    "chunk_id": "Italiano_p7_c0",
+    "doc_id": "Italiano",
+    "page": 7
+  },
+  {
+    "chunk_id": "Italiano_p8_c0",
+    "doc_id": "Italiano",
+    "page": 8
+  },
+  {
+    "chunk_id": "Italiano_p9_c0",
+    "doc_id": "Italiano",
+    "page": 9
+  },
+  {
+    "chunk_id": "Italiano_p10_c0",
+    "doc_id": "Italiano",
+    "page": 10
+  },
+  {
+    "chunk_id": "Italiano_p11_c0",
+    "doc_id": "Italiano",
+    "page": 11
+  },
+  {
+    "chunk_id": "Italiano_p12_c0",
+    "doc_id": "Italiano",
+    "page": 12
+  },
+  {
+    "chunk_id": "Italiano_p13_c0",
+    "doc_id": "Italiano",
+    "page": 13
+  },
+  {
+    "chunk_id": "Italiano_p14_c0",
+    "doc_id": "Italiano",
+    "page": 14
+  },
+  {
+    "chunk_id": "Italiano_p15_c0",
+    "doc_id": "Italiano",
+    "page": 15
+  },
+  {
+    "chunk_id": "Italiano_p15_c1",
+    "doc_id": "Italiano",
+    "page": 15
+  },
+  {
+    "chunk_id": "Italiano_p16_c0",
+    "doc_id": "Italiano",
+    "page": 16
+  },
+  {
+    "chunk_id": "Italiano_p17_c0",
+    "doc_id": "Italiano",
+    "page": 17
+  },
+  {
+    "chunk_id": "Italiano_p18_c0",
+    "doc_id": "Italiano",
+    "page": 18
+  },
+  {
+    "chunk_id": "Italiano_p19_c0",
+    "doc_id": "Italiano",
+    "page": 19
+  },
+  {
+    "chunk_id": "Euskera_p1_c0",
+    "doc_id": "Euskera",
+    "page": 1
+  },
+  {
+    "chunk_id": "Euskera_p3_c0",
+    "doc_id": "Euskera",
+    "page": 3
+  },
+  {
+    "chunk_id": "Euskera_p4_c0",
+    "doc_id": "Euskera",
+    "page": 4
+  },
+  {
+    "chunk_id": "Euskera_p4_c1",
+    "doc_id": "Euskera",
+    "page": 4
+  },
+  {
+    "chunk_id": "Euskera_p5_c0",
+    "doc_id": "Euskera",
+    "page": 5
+  },
+  {
+    "chunk_id": "Euskera_p6_c0",
+    "doc_id": "Euskera",
+    "page": 6
+  },
+  {
+    "chunk_id": "Euskera_p6_c1",
+    "doc_id": "Euskera",
+    "page": 6
+  },
+  {
+    "chunk_id": "Euskera_p7_c0",
+    "doc_id": "Euskera",
+    "page": 7
+  },
+  {
+    "chunk_id": "Euskera_p7_c1",
+    "doc_id": "Euskera",
+    "page": 7
+  },
+  {
+    "chunk_id": "Euskera_p8_c0",
+    "doc_id": "Euskera",
+    "page": 8
+  },
+  {
+    "chunk_id": "Euskera_p8_c1",
+    "doc_id": "Euskera",
+    "page": 8
+  },
+  {
+    "chunk_id": "Euskera_p9_c0",
+    "doc_id": "Euskera",
+    "page": 9
+  },
+  {
+    "chunk_id": "Euskera_p11_c0",
+    "doc_id": "Euskera",
+    "page": 11
+  },
+  {
+    "chunk_id": "Euskera_p12_c0",
+    "doc_id": "Euskera",
+    "page": 12
+  },
+  {
+    "chunk_id": "Euskera_p12_c1",
+    "doc_id": "Euskera",
+    "page": 12
+  },
+  {
+    "chunk_id": "Euskera_p12_c2",
+    "doc_id": "Euskera",
+    "page": 12
+  },
+  {
+    "chunk_id": "Euskera_p13_c0",
+    "doc_id": "Euskera",
+    "page": 13
+  },
+  {
+    "chunk_id": "Euskera_p13_c1",
+    "doc_id": "Euskera",
+    "page": 13
+  },
+  {
+    "chunk_id": "Euskera_p13_c2",
+    "doc_id": "Euskera",
+    "page": 13
+  },
+  {
+    "chunk_id": "Euskera_p14_c0",
+    "doc_id": "Euskera",
+    "page": 14
+  },
+  {
+    "chunk_id": "Euskera_p14_c1",
+    "doc_id": "Euskera",
+    "page": 14
+  },
+  {
+    "chunk_id": "Euskera_p14_c2",
+    "doc_id": "Euskera",
+    "page": 14
+  },
+  {
+    "chunk_id": "Euskera_p15_c0",
+    "doc_id": "Euskera",
+    "page": 15
+  },
+  {
+    "chunk_id": "Euskera_p16_c0",
+    "doc_id": "Euskera",
+    "page": 16
+  },
+  {
+    "chunk_id": "Euskera_p16_c1",
+    "doc_id": "Euskera",
+    "page": 16
+  },
+  {
+    "chunk_id": "Euskera_p16_c2",
+    "doc_id": "Euskera",
+    "page": 16
+  },
+  {
+    "chunk_id": "Euskera_p17_c0",
+    "doc_id": "Euskera",
+    "page": 17
+  },
+  {
+    "chunk_id": "Euskera_p17_c1",
+    "doc_id": "Euskera",
+    "page": 17
+  },
+  {
+    "chunk_id": "Euskera_p18_c0",
+    "doc_id": "Euskera",
+    "page": 18
+  },
+  {
+    "chunk_id": "Euskera_p18_c1",
+    "doc_id": "Euskera",
+    "page": 18
+  },
+  {
+    "chunk_id": "Euskera_p19_c0",
+    "doc_id": "Euskera",
+    "page": 19
+  },
+  {
+    "chunk_id": "Euskera_p19_c1",
+    "doc_id": "Euskera",
+    "page": 19
+  },
+  {
+    "chunk_id": "Euskera_p20_c0",
+    "doc_id": "Euskera",
+    "page": 20
+  },
+  {
+    "chunk_id": "Euskera_p20_c1",
+    "doc_id": "Euskera",
+    "page": 20
+  },
+  {
+    "chunk_id": "Euskera_p21_c0",
+    "doc_id": "Euskera",
+    "page": 21
+  },
+  {
+    "chunk_id": "Euskera_p21_c1",
+    "doc_id": "Euskera",
+    "page": 21
+  },
+  {
+    "chunk_id": "Euskera_p22_c0",
+    "doc_id": "Euskera",
+    "page": 22
+  },
+  {
+    "chunk_id": "Euskera_p22_c1",
+    "doc_id": "Euskera",
+    "page": 22
+  },
+  {
+    "chunk_id": "Euskera_p23_c0",
+    "doc_id": "Euskera",
+    "page": 23
+  },
+  {
+    "chunk_id": "Euskera_p23_c1",
+    "doc_id": "Euskera",
+    "page": 23
+  },
+  {
+    "chunk_id": "Euskera_p24_c0",
+    "doc_id": "Euskera",
+    "page": 24
+  },
+  {
+    "chunk_id": "Euskera_p24_c1",
+    "doc_id": "Euskera",
+    "page": 24
+  },
+  {
+    "chunk_id": "Euskera_p25_c0",
+    "doc_id": "Euskera",
+    "page": 25
+  },
+  {
+    "chunk_id": "Euskera_p25_c1",
+    "doc_id": "Euskera",
+    "page": 25
+  },
+  {
+    "chunk_id": "Euskera_p26_c0",
+    "doc_id": "Euskera",
+    "page": 26
+  },
+  {
+    "chunk_id": "Euskera_p26_c1",
+    "doc_id": "Euskera",
+    "page": 26
+  },
+  {
+    "chunk_id": "Euskera_p27_c0",
+    "doc_id": "Euskera",
+    "page": 27
+  },
+  {
+    "chunk_id": "Euskera_p27_c1",
+    "doc_id": "Euskera",
+    "page": 27
+  },
+  {
+    "chunk_id": "Euskera_p28_c0",
+    "doc_id": "Euskera",
+    "page": 28
+  },
+  {
+    "chunk_id": "Euskera_p28_c1",
+    "doc_id": "Euskera",
+    "page": 28
+  },
+  {
+    "chunk_id": "Euskera_p29_c0",
+    "doc_id": "Euskera",
+    "page": 29
+  },
+  {
+    "chunk_id": "Euskera_p29_c1",
+    "doc_id": "Euskera",
+    "page": 29
+  },
+  {
+    "chunk_id": "Euskera_p30_c0",
+    "doc_id": "Euskera",
+    "page": 30
+  },
+  {
+    "chunk_id": "Euskera_p30_c1",
+    "doc_id": "Euskera",
+    "page": 30
+  },
+  {
+    "chunk_id": "Euskera_p31_c0",
+    "doc_id": "Euskera",
+    "page": 31
+  },
+  {
+    "chunk_id": "Euskera_p31_c1",
+    "doc_id": "Euskera",
+    "page": 31
+  },
+  {
+    "chunk_id": "Euskera_p32_c0",
+    "doc_id": "Euskera",
+    "page": 32
+  },
+  {
+    "chunk_id": "Euskera_p32_c1",
+    "doc_id": "Euskera",
+    "page": 32
+  },
+  {
+    "chunk_id": "Euskera_p33_c0",
+    "doc_id": "Euskera",
+    "page": 33
+  },
+  {
+    "chunk_id": "Euskera_p33_c1",
+    "doc_id": "Euskera",
+    "page": 33
+  },
+  {
+    "chunk_id": "Euskera_p34_c0",
+    "doc_id": "Euskera",
+    "page": 34
+  },
+  {
+    "chunk_id": "Euskera_p34_c1",
+    "doc_id": "Euskera",
+    "page": 34
+  },
+  {
+    "chunk_id": "Euskera_p35_c0",
+    "doc_id": "Euskera",
+    "page": 35
+  },
+  {
+    "chunk_id": "Euskera_p36_c0",
+    "doc_id": "Euskera",
+    "page": 36
+  },
+  {
+    "chunk_id": "Euskera_p36_c1",
+    "doc_id": "Euskera",
+    "page": 36
+  },
+  {
+    "chunk_id": "Euskera_p37_c0",
+    "doc_id": "Euskera",
+    "page": 37
+  },
+  {
+    "chunk_id": "Euskera_p37_c1",
+    "doc_id": "Euskera",
+    "page": 37
+  },
+  {
+    "chunk_id": "Euskera_p38_c0",
+    "doc_id": "Euskera",
+    "page": 38
+  },
+  {
+    "chunk_id": "Euskera_p38_c1",
+    "doc_id": "Euskera",
+    "page": 38
+  },
+  {
+    "chunk_id": "Euskera_p39_c0",
+    "doc_id": "Euskera",
+    "page": 39
+  },
+  {
+    "chunk_id": "Euskera_p39_c1",
+    "doc_id": "Euskera",
+    "page": 39
+  },
+  {
+    "chunk_id": "Euskera_p40_c0",
+    "doc_id": "Euskera",
+    "page": 40
+  },
+  {
+    "chunk_id": "Euskera_p40_c1",
+    "doc_id": "Euskera",
+    "page": 40
+  },
+  {
+    "chunk_id": "Euskera_p41_c0",
+    "doc_id": "Euskera",
+    "page": 41
+  },
+  {
+    "chunk_id": "Euskera_p41_c1",
+    "doc_id": "Euskera",
+    "page": 41
+  },
+  {
+    "chunk_id": "Euskera_p42_c0",
+    "doc_id": "Euskera",
+    "page": 42
+  },
+  {
+    "chunk_id": "Euskera_p42_c1",
+    "doc_id": "Euskera",
+    "page": 42
+  },
+  {
+    "chunk_id": "Euskera_p43_c0",
+    "doc_id": "Euskera",
+    "page": 43
+  },
+  {
+    "chunk_id": "Euskera_p43_c1",
+    "doc_id": "Euskera",
+    "page": 43
+  },
+  {
+    "chunk_id": "Euskera_p44_c0",
+    "doc_id": "Euskera",
+    "page": 44
+  },
+  {
+    "chunk_id": "Euskera_p44_c1",
+    "doc_id": "Euskera",
+    "page": 44
+  },
+  {
+    "chunk_id": "Euskera_p45_c0",
+    "doc_id": "Euskera",
+    "page": 45
+  },
+  {
+    "chunk_id": "Euskera_p45_c1",
+    "doc_id": "Euskera",
+    "page": 45
+  },
+  {
+    "chunk_id": "Euskera_p46_c0",
+    "doc_id": "Euskera",
+    "page": 46
+  },
+  {
+    "chunk_id": "Euskera_p46_c1",
+    "doc_id": "Euskera",
+    "page": 46
+  },
+  {
+    "chunk_id": "Euskera_p47_c0",
+    "doc_id": "Euskera",
+    "page": 47
+  },
+  {
+    "chunk_id": "Euskera_p47_c1",
+    "doc_id": "Euskera",
+    "page": 47
+  },
+  {
+    "chunk_id": "Euskera_p48_c0",
+    "doc_id": "Euskera",
+    "page": 48
+  },
+  {
+    "chunk_id": "Euskera_p48_c1",
+    "doc_id": "Euskera",
+    "page": 48
+  },
+  {
+    "chunk_id": "Euskera_p49_c0",
+    "doc_id": "Euskera",
+    "page": 49
+  },
+  {
+    "chunk_id": "Euskera_p50_c0",
+    "doc_id": "Euskera",
+    "page": 50
+  },
+  {
+    "chunk_id": "Euskera_p50_c1",
+    "doc_id": "Euskera",
+    "page": 50
+  },
+  {
+    "chunk_id": "Euskera_p51_c0",
+    "doc_id": "Euskera",
+    "page": 51
+  },
+  {
+    "chunk_id": "Euskera_p51_c1",
+    "doc_id": "Euskera",
+    "page": 51
+  },
+  {
+    "chunk_id": "Euskera_p53_c0",
+    "doc_id": "Euskera",
+    "page": 53
+  },
+  {
+    "chunk_id": "Euskera_p54_c0",
+    "doc_id": "Euskera",
+    "page": 54
+  },
+  {
+    "chunk_id": "Euskera_p54_c1",
+    "doc_id": "Euskera",
+    "page": 54
+  },
+  {
+    "chunk_id": "Euskera_p54_c2",
+    "doc_id": "Euskera",
+    "page": 54
+  },
+  {
+    "chunk_id": "Euskera_p55_c0",
+    "doc_id": "Euskera",
+    "page": 55
+  },
+  {
+    "chunk_id": "Euskera_p55_c1",
+    "doc_id": "Euskera",
+    "page": 55
+  },
+  {
+    "chunk_id": "Euskera_p55_c2",
+    "doc_id": "Euskera",
+    "page": 55
+  },
+  {
+    "chunk_id": "Euskera_p55_c3",
+    "doc_id": "Euskera",
+    "page": 55
+  },
+  {
+    "chunk_id": "Euskera_p56_c0",
+    "doc_id": "Euskera",
+    "page": 56
+  },
+  {
+    "chunk_id": "Euskera_p56_c1",
+    "doc_id": "Euskera",
+    "page": 56
+  },
+  {
+    "chunk_id": "Euskera_p56_c2",
+    "doc_id": "Euskera",
+    "page": 56
+  },
+  {
+    "chunk_id": "Euskera_p56_c3",
+    "doc_id": "Euskera",
+    "page": 56
+  },
+  {
+    "chunk_id": "Euskera_p57_c0",
+    "doc_id": "Euskera",
+    "page": 57
+  },
+  {
+    "chunk_id": "Euskera_p57_c1",
+    "doc_id": "Euskera",
+    "page": 57
+  },
+  {
+    "chunk_id": "Euskera_p57_c2",
+    "doc_id": "Euskera",
+    "page": 57
+  },
+  {
+    "chunk_id": "Euskera_p57_c3",
+    "doc_id": "Euskera",
+    "page": 57
+  },
+  {
+    "chunk_id": "Euskera_p58_c0",
+    "doc_id": "Euskera",
+    "page": 58
+  },
+  {
+    "chunk_id": "Euskera_p58_c1",
+    "doc_id": "Euskera",
+    "page": 58
+  },
+  {
+    "chunk_id": "Euskera_p58_c2",
+    "doc_id": "Euskera",
+    "page": 58
+  },
+  {
+    "chunk_id": "Euskera_p59_c0",
+    "doc_id": "Euskera",
+    "page": 59
+  },
+  {
+    "chunk_id": "Euskera_p60_c0",
+    "doc_id": "Euskera",
+    "page": 60
+  },
+  {
+    "chunk_id": "Euskera_p60_c1",
+    "doc_id": "Euskera",
+    "page": 60
+  },
+  {
+    "chunk_id": "Euskera_p60_c2",
+    "doc_id": "Euskera",
+    "page": 60
+  },
+  {
+    "chunk_id": "Euskera_p60_c3",
+    "doc_id": "Euskera",
+    "page": 60
+  },
+  {
+    "chunk_id": "Euskera_p61_c0",
+    "doc_id": "Euskera",
+    "page": 61
+  },
+  {
+    "chunk_id": "Euskera_p61_c1",
+    "doc_id": "Euskera",
+    "page": 61
+  },
+  {
+    "chunk_id": "Euskera_p61_c2",
+    "doc_id": "Euskera",
+    "page": 61
+  },
+  {
+    "chunk_id": "Euskera_p61_c3",
+    "doc_id": "Euskera",
+    "page": 61
+  },
+  {
+    "chunk_id": "Euskera_p62_c0",
+    "doc_id": "Euskera",
+    "page": 62
+  },
+  {
+    "chunk_id": "Euskera_p62_c1",
+    "doc_id": "Euskera",
+    "page": 62
+  },
+  {
+    "chunk_id": "Euskera_p62_c2",
+    "doc_id": "Euskera",
+    "page": 62
+  },
+  {
+    "chunk_id": "Euskera_p63_c0",
+    "doc_id": "Euskera",
+    "page": 63
+  },
+  {
+    "chunk_id": "Euskera_p63_c1",
+    "doc_id": "Euskera",
+    "page": 63
+  },
+  {
+    "chunk_id": "Euskera_p63_c2",
+    "doc_id": "Euskera",
+    "page": 63
+  },
+  {
+    "chunk_id": "Euskera_p64_c0",
+    "doc_id": "Euskera",
+    "page": 64
+  },
+  {
+    "chunk_id": "Euskera_p65_c0",
+    "doc_id": "Euskera",
+    "page": 65
+  },
+  {
+    "chunk_id": "Euskera_p65_c1",
+    "doc_id": "Euskera",
+    "page": 65
+  },
+  {
+    "chunk_id": "Euskera_p66_c0",
+    "doc_id": "Euskera",
+    "page": 66
+  },
+  {
+    "chunk_id": "Euskera_p66_c1",
+    "doc_id": "Euskera",
+    "page": 66
+  },
+  {
+    "chunk_id": "Euskera_p67_c0",
+    "doc_id": "Euskera",
+    "page": 67
+  },
+  {
+    "chunk_id": "Euskera_p67_c1",
+    "doc_id": "Euskera",
+    "page": 67
+  },
+  {
+    "chunk_id": "Euskera_p67_c2",
+    "doc_id": "Euskera",
+    "page": 67
+  },
+  {
+    "chunk_id": "Euskera_p68_c0",
+    "doc_id": "Euskera",
+    "page": 68
+  },
+  {
+    "chunk_id": "Euskera_p68_c1",
+    "doc_id": "Euskera",
+    "page": 68
+  },
+  {
+    "chunk_id": "Euskera_p70_c0",
+    "doc_id": "Euskera",
+    "page": 70
+  },
+  {
+    "chunk_id": "Catalan_p1_c0",
+    "doc_id": "Catalan",
+    "page": 1
+  },
+  {
+    "chunk_id": "Catalan_p3_c0",
+    "doc_id": "Catalan",
+    "page": 3
+  },
+  {
+    "chunk_id": "Catalan_p4_c0",
+    "doc_id": "Catalan",
+    "page": 4
+  },
+  {
+    "chunk_id": "Catalan_p5_c0",
+    "doc_id": "Catalan",
+    "page": 5
+  },
+  {
+    "chunk_id": "Catalan_p6_c0",
+    "doc_id": "Catalan",
+    "page": 6
+  },
+  {
+    "chunk_id": "Catalan_p7_c0",
+    "doc_id": "Catalan",
+    "page": 7
+  },
+  {
+    "chunk_id": "Catalan_p7_c1",
+    "doc_id": "Catalan",
+    "page": 7
+  },
+  {
+    "chunk_id": "Catalan_p8_c0",
+    "doc_id": "Catalan",
+    "page": 8
+  },
+  {
+    "chunk_id": "Catalan_p8_c1",
+    "doc_id": "Catalan",
+    "page": 8
+  },
+  {
+    "chunk_id": "Catalan_p8_c2",
+    "doc_id": "Catalan",
+    "page": 8
+  },
+  {
+    "chunk_id": "Catalan_p9_c0",
+    "doc_id": "Catalan",
+    "page": 9
+  },
+  {
+    "chunk_id": "Catalan_p9_c1",
+    "doc_id": "Catalan",
+    "page": 9
+  },
+  {
+    "chunk_id": "Catalan_p9_c2",
+    "doc_id": "Catalan",
+    "page": 9
+  },
+  {
+    "chunk_id": "Catalan_p10_c0",
+    "doc_id": "Catalan",
+    "page": 10
+  },
+  {
+    "chunk_id": "Catalan_p10_c1",
+    "doc_id": "Catalan",
+    "page": 10
+  },
+  {
+    "chunk_id": "Catalan_p10_c2",
+    "doc_id": "Catalan",
+    "page": 10
+  },
+  {
+    "chunk_id": "Catalan_p11_c0",
+    "doc_id": "Catalan",
+    "page": 11
+  },
+  {
+    "chunk_id": "Catalan_p11_c1",
+    "doc_id": "Catalan",
+    "page": 11
+  },
+  {
+    "chunk_id": "Catalan_p11_c2",
+    "doc_id": "Catalan",
+    "page": 11
+  },
+  {
+    "chunk_id": "Catalan_p12_c0",
+    "doc_id": "Catalan",
+    "page": 12
+  },
+  {
+    "chunk_id": "Catalan_p12_c1",
+    "doc_id": "Catalan",
+    "page": 12
+  },
+  {
+    "chunk_id": "Catalan_p12_c2",
+    "doc_id": "Catalan",
+    "page": 12
+  },
+  {
+    "chunk_id": "Catalan_p13_c0",
+    "doc_id": "Catalan",
+    "page": 13
+  },
+  {
+    "chunk_id": "Catalan_p13_c1",
+    "doc_id": "Catalan",
+    "page": 13
+  },
+  {
+    "chunk_id": "Catalan_p13_c2",
+    "doc_id": "Catalan",
+    "page": 13
+  },
+  {
+    "chunk_id": "Catalan_p14_c0",
+    "doc_id": "Catalan",
+    "page": 14
+  },
+  {
+    "chunk_id": "Catalan_p14_c1",
+    "doc_id": "Catalan",
+    "page": 14
+  },
+  {
+    "chunk_id": "Catalan_p14_c2",
+    "doc_id": "Catalan",
+    "page": 14
+  },
+  {
+    "chunk_id": "Catalan_p15_c0",
+    "doc_id": "Catalan",
+    "page": 15
+  },
+  {
+    "chunk_id": "Catalan_p15_c1",
+    "doc_id": "Catalan",
+    "page": 15
+  },
+  {
+    "chunk_id": "Catalan_p16_c0",
+    "doc_id": "Catalan",
+    "page": 16
+  },
+  {
+    "chunk_id": "Catalan_p16_c1",
+    "doc_id": "Catalan",
+    "page": 16
+  },
+  {
+    "chunk_id": "Catalan_p16_c2",
+    "doc_id": "Catalan",
+    "page": 16
+  },
+  {
+    "chunk_id": "Catalan_p17_c0",
+    "doc_id": "Catalan",
+    "page": 17
+  },
+  {
+    "chunk_id": "Catalan_p17_c1",
+    "doc_id": "Catalan",
+    "page": 17
+  },
+  {
+    "chunk_id": "Catalan_p17_c2",
+    "doc_id": "Catalan",
+    "page": 17
+  },
+  {
+    "chunk_id": "Catalan_p18_c0",
+    "doc_id": "Catalan",
+    "page": 18
+  },
+  {
+    "chunk_id": "Catalan_p18_c1",
+    "doc_id": "Catalan",
+    "page": 18
+  },
+  {
+    "chunk_id": "Catalan_p18_c2",
+    "doc_id": "Catalan",
+    "page": 18
+  },
+  {
+    "chunk_id": "Catalan_p19_c0",
+    "doc_id": "Catalan",
+    "page": 19
+  },
+  {
+    "chunk_id": "Catalan_p19_c1",
+    "doc_id": "Catalan",
+    "page": 19
+  },
+  {
+    "chunk_id": "Catalan_p19_c2",
+    "doc_id": "Catalan",
+    "page": 19
+  },
+  {
+    "chunk_id": "Catalan_p20_c0",
+    "doc_id": "Catalan",
+    "page": 20
+  },
+  {
+    "chunk_id": "Catalan_p20_c1",
+    "doc_id": "Catalan",
+    "page": 20
+  },
+  {
+    "chunk_id": "Catalan_p20_c2",
+    "doc_id": "Catalan",
+    "page": 20
+  },
+  {
+    "chunk_id": "Catalan_p21_c0",
+    "doc_id": "Catalan",
+    "page": 21
+  },
+  {
+    "chunk_id": "Catalan_p21_c1",
+    "doc_id": "Catalan",
+    "page": 21
+  },
+  {
+    "chunk_id": "Catalan_p21_c2",
+    "doc_id": "Catalan",
+    "page": 21
+  },
+  {
+    "chunk_id": "Catalan_p22_c0",
+    "doc_id": "Catalan",
+    "page": 22
+  },
+  {
+    "chunk_id": "Catalan_p22_c1",
+    "doc_id": "Catalan",
+    "page": 22
+  },
+  {
+    "chunk_id": "Catalan_p22_c2",
+    "doc_id": "Catalan",
+    "page": 22
+  },
+  {
+    "chunk_id": "Catalan_p23_c0",
+    "doc_id": "Catalan",
+    "page": 23
+  },
+  {
+    "chunk_id": "Catalan_p23_c1",
+    "doc_id": "Catalan",
+    "page": 23
+  },
+  {
+    "chunk_id": "Catalan_p23_c2",
+    "doc_id": "Catalan",
+    "page": 23
+  },
+  {
+    "chunk_id": "Catalan_p24_c0",
+    "doc_id": "Catalan",
+    "page": 24
+  },
+  {
+    "chunk_id": "Catalan_p24_c1",
+    "doc_id": "Catalan",
+    "page": 24
+  },
+  {
+    "chunk_id": "Catalan_p25_c0",
+    "doc_id": "Catalan",
+    "page": 25
+  },
+  {
+    "chunk_id": "Catalan_p25_c1",
+    "doc_id": "Catalan",
+    "page": 25
+  },
+  {
+    "chunk_id": "Catalan_p26_c0",
+    "doc_id": "Catalan",
+    "page": 26
+  },
+  {
+    "chunk_id": "Catalan_p26_c1",
+    "doc_id": "Catalan",
+    "page": 26
+  },
+  {
+    "chunk_id": "Catalan_p26_c2",
+    "doc_id": "Catalan",
+    "page": 26
+  },
+  {
+    "chunk_id": "Catalan_p27_c0",
+    "doc_id": "Catalan",
+    "page": 27
+  },
+  {
+    "chunk_id": "Catalan_p27_c1",
+    "doc_id": "Catalan",
+    "page": 27
+  },
+  {
+    "chunk_id": "Catalan_p27_c2",
+    "doc_id": "Catalan",
+    "page": 27
+  },
+  {
+    "chunk_id": "Catalan_p28_c0",
+    "doc_id": "Catalan",
+    "page": 28
+  },
+  {
+    "chunk_id": "Catalan_p28_c1",
+    "doc_id": "Catalan",
+    "page": 28
+  },
+  {
+    "chunk_id": "Catalan_p28_c2",
+    "doc_id": "Catalan",
+    "page": 28
+  },
+  {
+    "chunk_id": "Catalan_p29_c0",
+    "doc_id": "Catalan",
+    "page": 29
+  },
+  {
+    "chunk_id": "Catalan_p29_c1",
+    "doc_id": "Catalan",
+    "page": 29
+  },
+  {
+    "chunk_id": "Catalan_p29_c2",
+    "doc_id": "Catalan",
+    "page": 29
+  },
+  {
+    "chunk_id": "Catalan_p30_c0",
+    "doc_id": "Catalan",
+    "page": 30
+  },
+  {
+    "chunk_id": "Catalan_p30_c1",
+    "doc_id": "Catalan",
+    "page": 30
+  },
+  {
+    "chunk_id": "Catalan_p30_c2",
+    "doc_id": "Catalan",
+    "page": 30
+  },
+  {
+    "chunk_id": "Catalan_p31_c0",
+    "doc_id": "Catalan",
+    "page": 31
+  },
+  {
+    "chunk_id": "Portugues_p1_c0",
+    "doc_id": "Portugues",
+    "page": 1
+  },
+  {
+    "chunk_id": "Portugues_p2_c0",
+    "doc_id": "Portugues",
+    "page": 2
+  },
+  {
+    "chunk_id": "Portugues_p3_c0",
+    "doc_id": "Portugues",
+    "page": 3
+  },
+  {
+    "chunk_id": "Portugues_p3_c1",
+    "doc_id": "Portugues",
+    "page": 3
+  },
+  {
+    "chunk_id": "Portugues_p4_c0",
+    "doc_id": "Portugues",
+    "page": 4
+  },
+  {
+    "chunk_id": "Portugues_p4_c1",
+    "doc_id": "Portugues",
+    "page": 4
+  },
+  {
+    "chunk_id": "Portugues_p5_c0",
+    "doc_id": "Portugues",
+    "page": 5
+  },
+  {
+    "chunk_id": "Portugues_p5_c1",
+    "doc_id": "Portugues",
+    "page": 5
+  },
+  {
+    "chunk_id": "Portugues_p6_c0",
+    "doc_id": "Portugues",
+    "page": 6
+  },
+  {
+    "chunk_id": "Portugues_p6_c1",
+    "doc_id": "Portugues",
+    "page": 6
+  },
+  {
+    "chunk_id": "Portugues_p7_c0",
+    "doc_id": "Portugues",
+    "page": 7
+  },
+  {
+    "chunk_id": "Portugues_p7_c1",
+    "doc_id": "Portugues",
+    "page": 7
+  },
+  {
+    "chunk_id": "Portugues_p8_c0",
+    "doc_id": "Portugues",
+    "page": 8
+  },
+  {
+    "chunk_id": "Portugues_p8_c1",
+    "doc_id": "Portugues",
+    "page": 8
+  },
+  {
+    "chunk_id": "Portugues_p9_c0",
+    "doc_id": "Portugues",
+    "page": 9
+  },
+  {
+    "chunk_id": "Portugues_p9_c1",
+    "doc_id": "Portugues",
+    "page": 9
+  },
+  {
+    "chunk_id": "Portugues_p10_c0",
+    "doc_id": "Portugues",
+    "page": 10
+  },
+  {
+    "chunk_id": "Portugues_p10_c1",
+    "doc_id": "Portugues",
+    "page": 10
+  },
+  {
+    "chunk_id": "Portugues_p11_c0",
+    "doc_id": "Portugues",
+    "page": 11
+  },
+  {
+    "chunk_id": "Portugues_p11_c1",
+    "doc_id": "Portugues",
+    "page": 11
+  },
+  {
+    "chunk_id": "Portugues_p12_c0",
+    "doc_id": "Portugues",
+    "page": 12
+  },
+  {
+    "chunk_id": "Portugues_p12_c1",
+    "doc_id": "Portugues",
+    "page": 12
+  },
+  {
+    "chunk_id": "Portugues_p13_c0",
+    "doc_id": "Portugues",
+    "page": 13
+  },
+  {
+    "chunk_id": "Portugues_p13_c1",
+    "doc_id": "Portugues",
+    "page": 13
+  },
+  {
+    "chunk_id": "Portugues_p14_c0",
+    "doc_id": "Portugues",
+    "page": 14
+  },
+  {
+    "chunk_id": "Portugues_p14_c1",
+    "doc_id": "Portugues",
+    "page": 14
+  },
+  {
+    "chunk_id": "Portugues_p15_c0",
+    "doc_id": "Portugues",
+    "page": 15
+  },
+  {
+    "chunk_id": "Portugues_p16_c0",
+    "doc_id": "Portugues",
+    "page": 16
+  },
+  {
+    "chunk_id": "Portugues_p16_c1",
+    "doc_id": "Portugues",
+    "page": 16
+  },
+  {
+    "chunk_id": "Portugues_p17_c0",
+    "doc_id": "Portugues",
+    "page": 17
+  },
+  {
+    "chunk_id": "Portugues_p18_c0",
+    "doc_id": "Portugues",
+    "page": 18
+  },
+  {
+    "chunk_id": "Portugues_p19_c0",
+    "doc_id": "Portugues",
+    "page": 19
+  },
+  {
+    "chunk_id": "Portugues_p20_c0",
+    "doc_id": "Portugues",
+    "page": 20
+  },
+  {
+    "chunk_id": "Portugues_p21_c0",
+    "doc_id": "Portugues",
+    "page": 21
+  },
+  {
+    "chunk_id": "Portugues_p22_c0",
+    "doc_id": "Portugues",
+    "page": 22
+  },
+  {
+    "chunk_id": "Portugues_p23_c0",
+    "doc_id": "Portugues",
+    "page": 23
+  },
+  {
+    "chunk_id": "Portugues_p24_c0",
+    "doc_id": "Portugues",
+    "page": 24
+  },
+  {
+    "chunk_id": "Portugues_p25_c0",
+    "doc_id": "Portugues",
+    "page": 25
+  },
+  {
+    "chunk_id": "Portugues_p26_c0",
+    "doc_id": "Portugues",
+    "page": 26
+  },
+  {
+    "chunk_id": "Portugues_p27_c0",
+    "doc_id": "Portugues",
+    "page": 27
+  },
+  {
+    "chunk_id": "Portugues_p28_c0",
+    "doc_id": "Portugues",
+    "page": 28
+  },
+  {
+    "chunk_id": "Portugues_p29_c0",
+    "doc_id": "Portugues",
+    "page": 29
+  },
+  {
+    "chunk_id": "Portugues_p30_c0",
+    "doc_id": "Portugues",
+    "page": 30
+  },
+  {
+    "chunk_id": "Portugues_p31_c0",
+    "doc_id": "Portugues",
+    "page": 31
+  },
+  {
+    "chunk_id": "Portugues_p32_c0",
+    "doc_id": "Portugues",
+    "page": 32
+  },
+  {
+    "chunk_id": "Portugues_p33_c0",
+    "doc_id": "Portugues",
+    "page": 33
+  },
+  {
+    "chunk_id": "Portugues_p34_c0",
+    "doc_id": "Portugues",
+    "page": 34
+  },
+  {
+    "chunk_id": "Portugues_p35_c0",
+    "doc_id": "Portugues",
+    "page": 35
+  },
+  {
+    "chunk_id": "Portugues_p36_c0",
+    "doc_id": "Portugues",
+    "page": 36
+  },
+  {
+    "chunk_id": "Portugues_p37_c0",
+    "doc_id": "Portugues",
+    "page": 37
+  },
+  {
+    "chunk_id": "Portugues_p38_c0",
+    "doc_id": "Portugues",
+    "page": 38
+  },
+  {
+    "chunk_id": "Portugues_p39_c0",
+    "doc_id": "Portugues",
+    "page": 39
+  },
+  {
+    "chunk_id": "Portugues_p40_c0",
+    "doc_id": "Portugues",
+    "page": 40
+  },
+  {
+    "chunk_id": "Portugues_p40_c1",
+    "doc_id": "Portugues",
+    "page": 40
+  },
+  {
+    "chunk_id": "Portugues_p41_c0",
+    "doc_id": "Portugues",
+    "page": 41
+  },
+  {
+    "chunk_id": "Portugues_p41_c1",
+    "doc_id": "Portugues",
+    "page": 41
+  },
+  {
+    "chunk_id": "Portugues_p42_c0",
+    "doc_id": "Portugues",
+    "page": 42
+  },
+  {
+    "chunk_id": "Portugues_p42_c1",
+    "doc_id": "Portugues",
+    "page": 42
+  },
+  {
+    "chunk_id": "Portugues_p43_c0",
+    "doc_id": "Portugues",
+    "page": 43
+  },
+  {
+    "chunk_id": "Portugues_p43_c1",
+    "doc_id": "Portugues",
+    "page": 43
+  },
+  {
+    "chunk_id": "Portugues_p44_c0",
+    "doc_id": "Portugues",
+    "page": 44
+  },
+  {
+    "chunk_id": "Portugues_p45_c0",
+    "doc_id": "Portugues",
+    "page": 45
+  },
+  {
+    "chunk_id": "Portugues_p46_c0",
+    "doc_id": "Portugues",
+    "page": 46
+  },
+  {
+    "chunk_id": "Portugues_p46_c1",
+    "doc_id": "Portugues",
+    "page": 46
+  },
+  {
+    "chunk_id": "Portugues_p47_c0",
+    "doc_id": "Portugues",
+    "page": 47
+  },
+  {
+    "chunk_id": "Portugues_p47_c1",
+    "doc_id": "Portugues",
+    "page": 47
+  },
+  {
+    "chunk_id": "Portugues_p48_c0",
+    "doc_id": "Portugues",
+    "page": 48
+  },
+  {
+    "chunk_id": "Portugues_p48_c1",
+    "doc_id": "Portugues",
+    "page": 48
+  },
+  {
+    "chunk_id": "Portugues_p49_c0",
+    "doc_id": "Portugues",
+    "page": 49
+  },
+  {
+    "chunk_id": "Frances_p1_c0",
+    "doc_id": "Frances",
+    "page": 1
+  },
+  {
+    "chunk_id": "Frances_p2_c0",
+    "doc_id": "Frances",
+    "page": 2
+  },
+  {
+    "chunk_id": "Frances_p3_c0",
+    "doc_id": "Frances",
+    "page": 3
+  },
+  {
+    "chunk_id": "Frances_p4_c0",
+    "doc_id": "Frances",
+    "page": 4
+  },
+  {
+    "chunk_id": "Frances_p5_c0",
+    "doc_id": "Frances",
+    "page": 5
+  },
+  {
+    "chunk_id": "Frances_p6_c0",
+    "doc_id": "Frances",
+    "page": 6
+  },
+  {
+    "chunk_id": "Frances_p6_c1",
+    "doc_id": "Frances",
+    "page": 6
+  },
+  {
+    "chunk_id": "Frances_p7_c0",
+    "doc_id": "Frances",
+    "page": 7
+  },
+  {
+    "chunk_id": "Frances_p8_c0",
+    "doc_id": "Frances",
+    "page": 8
+  },
+  {
+    "chunk_id": "Ingles_p1_c0",
+    "doc_id": "Ingles",
+    "page": 1
+  },
+  {
+    "chunk_id": "Ingles_p2_c0",
+    "doc_id": "Ingles",
+    "page": 2
+  },
+  {
+    "chunk_id": "Ingles_p3_c0",
+    "doc_id": "Ingles",
+    "page": 3
+  },
+  {
+    "chunk_id": "Ingles_p4_c0",
+    "doc_id": "Ingles",
+    "page": 4
+  },
+  {
+    "chunk_id": "Ingles_p5_c0",
+    "doc_id": "Ingles",
+    "page": 5
+  },
+  {
+    "chunk_id": "Ingles_p6_c0",
+    "doc_id": "Ingles",
+    "page": 6
+  },
+  {
+    "chunk_id": "Ingles_p7_c0",
+    "doc_id": "Ingles",
+    "page": 7
+  },
+  {
+    "chunk_id": "Ingles_p8_c0",
+    "doc_id": "Ingles",
+    "page": 8
+  },
+  {
+    "chunk_id": "Ingles_p9_c0",
+    "doc_id": "Ingles",
+    "page": 9
+  },
+  {
+    "chunk_id": "Ingles_p10_c0",
+    "doc_id": "Ingles",
+    "page": 10
+  },
+  {
+    "chunk_id": "Ingles_p11_c0",
+    "doc_id": "Ingles",
+    "page": 11
+  },
+  {
+    "chunk_id": "Ingles_p12_c0",
+    "doc_id": "Ingles",
+    "page": 12
+  },
+  {
+    "chunk_id": "Ingles_p13_c0",
+    "doc_id": "Ingles",
+    "page": 13
+  },
+  {
+    "chunk_id": "Ingles_p14_c0",
+    "doc_id": "Ingles",
+    "page": 14
+  },
+  {
+    "chunk_id": "Ingles_p15_c0",
+    "doc_id": "Ingles",
+    "page": 15
+  },
+  {
+    "chunk_id": "Ingles_p16_c0",
+    "doc_id": "Ingles",
+    "page": 16
+  },
+  {
+    "chunk_id": "Ingles_p17_c0",
+    "doc_id": "Ingles",
+    "page": 17
+  },
+  {
+    "chunk_id": "Ingles_p18_c0",
+    "doc_id": "Ingles",
+    "page": 18
+  },
+  {
+    "chunk_id": "Ingles_p19_c0",
+    "doc_id": "Ingles",
+    "page": 19
+  }
+]

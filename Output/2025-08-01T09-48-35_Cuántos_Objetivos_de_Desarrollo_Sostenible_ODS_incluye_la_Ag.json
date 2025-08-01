@@ -1,0 +1,26 @@
+{
+  "answer": "La Agenda 2030 incluye 17 Objetivos de Desarrollo Sostenible.",
+  "sources": [
+    {
+      "chunk_id": "Español_p1_c0",
+      "doc_id": "Español",
+      "page": 1,
+      "score": 0.7686391472816467,
+      "excerpt": "FICHA EXPLICATIVA PROJECT DESCRIPTION ¿QUÉ ES LA AGENDA 2030? La Agenda 2030 es un acuerdo integral, multidimensional (aborda la dimensión económica, la social y la ambiental del desarrollo sostenible) y de aplicación universal firmado por los Estados miembros de Naciones Unidas. Este plan de acción…"
+    },
+    {
+      "chunk_id": "Italiano_p2_c0",
+      "doc_id": "Italiano",
+      "page": 2,
+      "score": 0.7154459953308105,
+      "excerpt": "L’Agenda 2030 dell’Onu e gli Obiettivi di Sviluppo Sostenibile L’Agenda 2030 per lo Sviluppo Sostenibile è un programma d’azione per le persone, il pianeta e la prosperità sottoscritto nel settembre 2015 dai governi dei 193 Paesi membri dell’Onu. Essa ingloba 17 Obiettivi per lo sviluppo sostenibile…"
+    },
+    {
+      "chunk_id": "Frances_p2_c0",
+      "doc_id": "Frances",
+      "page": 2,
+      "score": 0.6774564981460571,
+      "excerpt": "Les ODD QU’EST CE QUE LES OBJECTIFS MONDIAUX 2 POUR UN DÉVELOPPEMENT DURABLE ? Le 25 septembre 2015, en parallèle de l’Assemblée générale des Nations unies, 193 dirigeants de la planète se sont engagés sur 17 objectifs mondiaux afin d’atteindre 3 supers objectifs d’ici 2030 : • Mettre fin à l’extrêm…"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "No encuentro esa información en los documentos.",
+  "sources": [
+    {
+      "chunk_id": "ejemplo_chunk_id",
+      "doc_id": "ejemplo_doc_id",
+      "page": 1,
+      "score": 0.0,
+      "excerpt": "Este es un excerpt de ejemplo."
+    }
+  ]
+}

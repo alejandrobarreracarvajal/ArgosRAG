@@ -1,0 +1,13 @@
+pdfplumber
+langdetect
+tiktoken
+faiss-cpu
+numpy
+sentence-transformers
+jsonschema
+requests
+transformers
+accelerate
+# opcional, si procesas .docx
+docx
+python-docx

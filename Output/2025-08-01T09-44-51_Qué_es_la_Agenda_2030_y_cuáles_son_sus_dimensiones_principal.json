@@ -1,0 +1,19 @@
+{
+  "answer": "La Agenda 2030 es un acuerdo integral, multidimensional (aborda la dimensión económica, la social y la ambiental del desarrollo sostenible) y de aplicación universal firmado por los Estados miembros de Naciones Unidas. Es un plan de acción para las personas, para el planeta y para la prosperidad, que busca fortalecer la paz universal con más libertad.",
+  "sources": [
+    {
+      "chunk_id": "Español_p1_c0",
+      "doc_id": "Español",
+      "page": 1,
+      "score": 0.704308032989502,
+      "excerpt": "FICHA EXPLICATIVA PROJECT DESCRIPTION ¿QUÉ ES LA AGENDA 2030? La Agenda 2030 es un acuerdo integral, multidimensional (aborda la dimensión económica, la social y la ambiental del desarrollo sostenible) y de aplicación universal firmado por los Estados miembros de Naciones Unidas. Este plan de acción…"
+    },
+    {
+      "chunk_id": "Portugues_p1_c0",
+      "doc_id": "Portugues",
+      "page": 1,
+      "score": 0.6467094421386719,
+      "excerpt": "Transformando Nosso Mundo: A Agenda 2030 para o Desenvolvimento Sustentável Preâmbulo Esta Agenda é um plano de ação para as pessoas, para o planeta e para a prosperidade. Ela também busca fortalecer a paz universal com mais liberdade."
+    }
+  ]
+}
